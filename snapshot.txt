@@ -1,4 +1,6 @@
 #cfg:afdaf2dec416
+doc	- Acta n.º 7 de la sesión celebrebrada por el Tribunal en fecha 24 de noviembre de 2026 -> https://www.uah.es/export/sites/nuevauah/es/empleo-publico/PAS/.galleries/Funcionario/2026/7.-Acta-7-24-noviembre-2026.-F-S.pdf
+doc	- Acuerdo de 11 de diciembre de 2026 del Tribunal por el que se publican las puntuaciones provisionales del ejercicio de la fase de oposición -> https://www.uah.es/export/sites/nuevauah/es/empleo-publico/PAS/.galleries/Funcionario/2026/Acuerdo-8-Publicacion-puntuacion-provisional-fase-oposicion.F-S.pdf
 doc	Acuerdo de 24 de noviembre de 2026 del Tribunal por el que se publica la plantilla definitiva de respuestas correctas del ejercicio de la fase oposición -> https://www.uah.es/export/sites/nuevauah/es/empleo-publico/PAS/.galleries/Funcionario/2026/Acuerdo-7-Publicacion-plantilla-definitiva-de-respuestas.report.pdf
 doc	- Cuestionario del ejercicio de la fase de oposición -> https://www.uah.es/export/sites/nuevauah/es/empleo-publico/PAS/.galleries/Funcionario/2026/Examen_Auxiliar_Informatica.F-S.pdf
 doc	- Acuerdo de 9 de noviembre de 2026 del Tribunal por el que se publica la plantilla provisional de respuestas correctas de la fase de oposición -> https://www.uah.es/export/sites/nuevauah/es/empleo-publico/PAS/.galleries/Funcionario/2026/Acuerdo-5-Plantilla-provisional-respuestas-Auxliar-Informatica.F-S.pdf
@@ -26,6 +28,7 @@ txt	Personal técnico de gestión de administración y servicios
 txt	Convocatorias
 txt	CONVOCATORIA DE PRUEBAS SELECTIVAS PARA EL INGRESO EN LA ESCALA DE TÉCNICOS AUXILIARES DE INFORMÁTICA, GRUPO C, SUBGRUPO C1
 txt	Resolución de 4 de marzo de 2026, de la Universidad de Alcalá, por la que se convocan pruebas selectivas para ingreso, por el sistema general de acceso libre, en la Escala de Técnicos Auxiliares de Informática, Grupo C, Subgrupo C1
+txt	El plazo de presentación de alegaciones comprende desde el día 14 al 16 de diciembre de 2026, ambos incluidos
 txt	- Acuerdo de 24 de noviembre de 2026 del Tribunal por el que se publica la plantilla definitiva de respuestas correctas del ejercicio de la fase oposición
 txt	El plazo de presentación de alegaciones comprende desde el día 10 al 12 de noviembre de 2026, ambos incluidos
 txt	- Acta n.º 6 de la sesión celebrada por el Tribunal en fecha 7 de noviembre de 2026
